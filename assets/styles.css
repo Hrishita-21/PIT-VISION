@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --ink: #0f0b0d;
+  --panel: #1b1216;
+  --panel-soft: #24161c;
+  --scarlet: #e22d4f;
+  --scarlet-soft: #ff6680;
+  --rose: #d9a4ab;
+  --ivory: #f7f1ee;
+  --line: rgba(255, 210, 220, 0.12);
+}
+
+html, body, [class*="css"] { font-family: 'Manrope', sans-serif; }
+.stApp { background: radial-gradient(circle at 75% -10%, #4a1723 0, #170d12 32%, var(--ink) 72%); color: var(--ivory); }
+.block-container { max-width: 1480px; padding: 2.2rem 3rem 3.5rem; }
+section[data-testid="stSidebar"] { background: #130b0f; border-right: 1px solid var(--line); }
+section[data-testid="stSidebar"] > div { padding: 1.8rem 1.2rem; }
+
+.brand-lockup { display: flex; align-items: center; gap: .7rem; margin-bottom: 2rem; }
+.brand-mark { width: 34px; height: 34px; border: 1px solid rgba(255,255,255,.28); border-radius: 50%; display: grid; place-items: center; color: var(--scarlet-soft); font-weight: 800; font-size: .9rem; }
+.brand-name { letter-spacing: .15em; font-size: .78rem; font-weight: 800; }
+.eyebrow { text-transform: uppercase; color: var(--scarlet-soft); letter-spacing: .18em; font-size: .68rem; font-weight: 800; }
+.hero-title { font-family: 'DM Serif Display', serif; font-size: clamp(2.8rem, 6vw, 5.6rem); line-height: .94; letter-spacing: -.045em; margin: .45rem 0 .9rem; max-width: 760px; }
+.hero-subtitle { color: var(--rose); font-size: .95rem; max-width: 640px; line-height: 1.7; }
+.live-pill { display: inline-flex; align-items: center; gap: .45rem; background: rgba(226,45,79,.13); border: 1px solid rgba(255,102,128,.25); padding: .42rem .7rem; border-radius: 999px; color: #ff93a4; font-size: .7rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+.live-dot { width: 7px; height: 7px; background: #ff6680; border-radius: 50%; box-shadow: 0 0 0 4px rgba(226,45,79,.17); }
+
+.metric-row { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: .85rem; margin: 2.4rem 0 1.8rem; }
+.metric-card { background: rgba(27,18,22,.78); border: 1px solid var(--line); border-radius: 16px; padding: 1rem 1.15rem; min-height: 108px; }
+.metric-label { color: var(--rose); font-size: .7rem; text-transform: uppercase; letter-spacing: .13em; font-weight: 700; }
+.metric-value { color: var(--ivory); font-size: 2rem; font-weight: 800; margin-top: .35rem; letter-spacing: -.04em; }
+.metric-note { color: #938087; font-size: .72rem; margin-top: .25rem; }
+
+.section-head { display:flex; align-items: end; justify-content: space-between; gap: 1rem; margin: 1.9rem 0 .85rem; }
+.section-title { font-size: 1.15rem; font-weight: 800; letter-spacing: -.02em; }
+.section-note { color: #a88790; font-size: .77rem; }
+.panel { background: linear-gradient(145deg, rgba(31,19,25,.96), rgba(18,12,15,.9)); border: 1px solid var(--line); border-radius: 18px; padding: 1.1rem 1.25rem; box-shadow: 0 20px 60px rgba(0,0,0,.18); }
+.alert-panel { border-color: rgba(226,45,79,.42); background: linear-gradient(135deg, rgba(88,22,38,.75), rgba(25,15,19,.95)); }
+.commentary { font-family: 'DM Serif Display', serif; font-size: 1.45rem; line-height: 1.2; letter-spacing: -.02em; color: #fff6f4; }
+.commentary small { font-family: 'Manrope', sans-serif; color: var(--rose); font-size: .73rem; }
+.tag { display: inline-block; padding: .28rem .5rem; border-radius: 6px; background: rgba(226,45,79,.12); color: #ff97a8; font-size: .68rem; font-weight: 800; text-transform: uppercase; letter-spacing: .09em; }
+.offer-card { display: flex; justify-content: space-between; gap: 1rem; align-items: center; border-top: 1px solid var(--line); padding-top: 1rem; margin-top: 1rem; }
+.offer-name { font-weight: 800; font-size: .88rem; }
+.offer-price { color: var(--scarlet-soft); font-weight: 800; }
+.offer-why { color: var(--rose); font-size: .72rem; margin-top: .22rem; }
+
+div[data-testid="stDataFrame"] { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.stButton button { border: 1px solid rgba(255,255,255,.14); border-radius: 10px; background: #2a151d; color: var(--ivory); font-weight: 700; }
+.stButton button:hover { border-color: var(--scarlet); color: #fff; }
+.stSelectbox label, .stSlider label, .stRadio label { color: var(--rose) !important; font-size: .73rem !important; text-transform: uppercase; letter-spacing: .1em; font-weight: 800; }
+footer { visibility: hidden; }
+@media (max-width: 900px) { .block-container { padding: 1.5rem 1.1rem 2.5rem; } .metric-row { grid-template-columns: repeat(2, minmax(0, 1fr)); } .hero-title { font-size: 3.1rem; } }

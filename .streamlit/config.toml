@@ -1,0 +1,14 @@
+[server]
+headless = true
+enableCORS = false
+enableXsrfProtection = false
+port = 8501
+address = "localhost"
+
+[theme]
+base = "dark"
+primaryColor = "#E22D4F"
+backgroundColor = "#0F0B0D"
+secondaryBackgroundColor = "#1B1216"
+textColor = "#F7F1EE"
+font = "sans serif"
